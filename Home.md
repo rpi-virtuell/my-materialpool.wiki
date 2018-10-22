@@ -1,1 +1,1 @@
-Welcome to the my-materialpool wiki!
+my-materialpool wiki!
